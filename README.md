@@ -1,4 +1,4 @@
-# magpie-harness-skills
+# magpie-harness
 
 DeepSeek Harness / magpie 平台运行与长任务纪律技能合集。
 
@@ -14,7 +14,7 @@ DeepSeek Harness / magpie 平台运行与长任务纪律技能合集。
 ## 安装到 DSH / magpie
 
 ```powershell
-git clone https://github.com/nircikt/magpie-harness-skills.git
-cd magpie-harness-skills
+git clone https://github.com/nircikt/magpie-harness.git
+cd magpie-harness
 Get-ChildItem skills -Directory | ForEach-Object { Copy-Item -Recurse $_.FullName <DSH_HOME>\skills\ }
 ```
